@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YE Studio – Cinematic AI Prompts &amp; Tutorials</title>
+    <meta
+      name="description"
+      content="Explore production-tested AI video and photography prompts, Seedance guides, model reviews, and creative services curated by Youssef El Ouazzani."
+    />
+    <meta property="og:site_name" content="YE Studio" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="YE Studio – Cinematic AI Prompts &amp; Tutorials" />
+    <meta
+      property="og:description"
+      content="Explore production-tested AI video and photography prompts, Seedance guides, model reviews, and creative services curated by Youssef El Ouazzani."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="YE Studio – Cinematic AI Prompts &amp; Tutorials" />
+    <meta
+      name="twitter:description"
+      content="Production-tested AI video and photography prompts, Seedance tutorials, and Reels hooks by Youssef El Ouazzani."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "YE Studio",
+        "description": "Cinematic AI video and image prompts, tutorials, AI tool reviews, and creative production services by Youssef El Ouazzani.",
+        "author": {
+          "@type": "Person",
+          "name": "Youssef El Ouazzani",
+          "sameAs": ["https://instagram.com/ysf0e"]
+        }
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var winter = localStorage.getItem('ye-studio-winter-mode') === 'true';
+          var saved = localStorage.getItem('ye-studio-theme');
+          if (winter) {
+            document.documentElement.classList.add('dark', 'winter');
+          } else if (saved === 'light') {
+            document.documentElement.classList.remove('dark', 'winter');
+          } else {
+            document.documentElement.classList.add('dark');
+            document.documentElement.classList.remove('winter');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "YE Studio",
+  "description": "Cinematic AI video and image prompts, tutorials, and tool reviews by Youssef El Ouazzani.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
